@@ -8,5 +8,4 @@ Paper-Rock-Scissors simulation (VCL) is one of [Richèl Bilderbeek's tools](http
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/PaperRockScissorsVcl)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
