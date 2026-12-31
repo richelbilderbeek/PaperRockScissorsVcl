@@ -2,7 +2,7 @@
 site_name = "Paper-Rock-Scissors simulation (VCL)"
 site_url = "https://richelbilderbeek.github.io/PaperRockScissorsVcl/"
 repo_url = "https://github.com/richelbilderbeek/PaperRockScissorsVcl"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
